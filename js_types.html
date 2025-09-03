@@ -6,14 +6,18 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>
+    <h1> 
         <!-- inline js example -->
          <button onclick="alert('inline js')">click me inline</button>
 
          <!-- internal js  -->
-          <!-- <button onclick="showmseg"></button> -->
+          <button onclick="showmeg1()">click me internal</button>
+          <button onclick="showmeg2()">click me external</button>
     </h1>
     <script>
+        function showmeg1(){
+            alert("this is internal example");
+        }
         var city ="i love pune";
         document.write(city);
         document.write("<br>");
@@ -26,5 +30,10 @@
         document.write(city);
         document.write("<br>");
     </script>
+    <script src="js/script1.js"></script>
+
+
+
+
 </body>
 </html>
